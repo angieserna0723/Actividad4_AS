@@ -1,0 +1,11 @@
+Referencias bibliográficas sugeridas para el documento final
+
+Cuevas Álvarez, A. (2016). Python 3: curso práctico. RA-MA Editorial.
+
+Fabrizio Romano, Baka, B., & Phillips, D. (2019). Getting Started with Python: Understand Key Data Structures and Use Python in Object-oriented Programming. Packt Publishing.
+
+Silva, F. D. (2025). Basics of using GitHub [Objeto virtual de información OVI]. Repositorio Institucional UNAD.
+
+Van Rossum, G., & Drake Jr., F. L. (2024). El tutorial de Python. Python Software Foundation. https://docs.python.org/es/3.12/tutorial/errors.html
+
+Zambrano, J. P. (2025). Introducción al uso de GitHub [Objeto virtual de información OVI]. Repositorio Institucional UNAD.

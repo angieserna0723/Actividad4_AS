@@ -1,0 +1,21 @@
+Cliente registrado: C001
+2. Registrar cliente con nombre vacío | Error controlado: El nombre del cliente debe tener mínimo 3 caracteres.
+3. Registrar cliente con identificación incorrecta | Error controlado: La identificación debe contener solo números.
+Servicio registrado: S001
+5. Registrar sala con costo negativo | Error controlado: El costo base debe ser mayor que cero.
+6. Registrar alquiler de equipo con cantidad cero | Error controlado: La cantidad de equipos debe ser mayor que cero.
+Servicio registrado: S004
+Servicio registrado: S005
+Reserva creada: R001
+Reserva confirmada: R001
+Reserva procesada: R001 por valor 159043.5
+Finalizó intento de procesamiento para reserva: R001
+10. Crear reserva con duración negativa | Error controlado: No fue posible crear la reserva por duración inválida.
+Detalle técnico: La duración debe ser mayor que cero.
+Reserva creada: R003
+11. Confirmar reserva con servicio no disponible | Error controlado: El servicio no está disponible actualmente.
+Reserva creada: R004
+12. Procesar una reserva sin confirmar | Error controlado: Primero se debe confirmar la reserva.
+Reserva creada: R005
+Reserva confirmada: R005
+Reserva cancelada: R005
